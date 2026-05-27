@@ -6,5 +6,6 @@ public class Test {
         System.out.println("777");
         System.out.println("888");
         System.out.println("999");
+        System.out.println("000");
     }
 }
